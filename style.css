@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f1f1f1;
+}
+
+h1 {
+   color: #e50c0c;
+    margin-top: 30px;
+}
+
+h1 span {
+    font-size: 18px;
+    color: #a0612e;
+}
+
+.button-container {
+    display: grid;
+    grid-template-columns: repeat(2, 150px);
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+button {
+    background-color: #7b1350;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #d4802d;
+}
